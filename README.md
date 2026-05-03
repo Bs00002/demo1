@@ -382,8 +382,7 @@ Phase 2 will include:
 
 ## 📞 Support
 
-For questions or support, contact: contact@yourcompany.com
-
+For questions or support, contact: basnari000002@gmail.com
 ---
 
 **Note**: This is a demo version (Phase 1). Full production version with backend will be delivered in Phase 2 after approval.
