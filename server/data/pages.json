@@ -1,0 +1,26 @@
+[
+  {
+    "id": "home",
+    "title": "Enterprise Technology Solutions That Scale",
+    "slug": "home",
+    "excerpt": "Mission-critical IT, cloud, security, and engineering services for global organizations.",
+    "status": "published",
+    "updatedAt": "2026-05-02T18:51:50.058Z"
+  },
+  {
+    "id": "about",
+    "title": "Built for Complex Enterprise Environments",
+    "slug": "about",
+    "excerpt": "A senior delivery partner combining strategy, engineering, operations, and security.",
+    "status": "published",
+    "updatedAt": "2026-05-02T18:51:50.058Z"
+  },
+  {
+    "id": "contact",
+    "title": "Talk to an Enterprise Technology Advisor",
+    "slug": "contact",
+    "excerpt": "Start a conversation about modernization, cloud operations, security, or managed IT.",
+    "status": "published",
+    "updatedAt": "2026-05-02T18:51:50.058Z"
+  }
+]

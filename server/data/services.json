@@ -1,0 +1,86 @@
+[
+  {
+    "id": "1",
+    "title": "Enterprise Software Engineering",
+    "description": "Custom applications architected for scale, security, and maintainability.",
+    "tags": [
+      "Microservices",
+      "APIs",
+      "Cloud Native"
+    ],
+    "status": "published",
+    "createdAt": "2026-05-02T18:51:50.055Z"
+  },
+  {
+    "id": "2",
+    "title": "Cloud Infrastructure & DevOps",
+    "description": "AWS, Azure, and GCP solutions with automated CI/CD pipelines and platform guardrails.",
+    "tags": [
+      "AWS",
+      "Kubernetes",
+      "Terraform"
+    ],
+    "status": "published",
+    "createdAt": "2026-05-02T18:51:50.056Z"
+  },
+  {
+    "id": "3",
+    "title": "Cybersecurity & Compliance",
+    "description": "Zero-trust architecture, compliance readiness, and continuous security operations.",
+    "tags": [
+      "SOC 2",
+      "Zero Trust",
+      "Risk"
+    ],
+    "status": "published",
+    "createdAt": "2026-05-02T18:51:50.056Z"
+  },
+  {
+    "id": "4",
+    "title": "Data Platforms & AI Enablement",
+    "description": "Modern data foundations, analytics platforms, and AI-ready workflows for decision teams.",
+    "tags": [
+      "Data Mesh",
+      "Analytics",
+      "AI"
+    ],
+    "status": "published",
+    "createdAt": "2026-05-02T18:51:50.056Z"
+  },
+  {
+    "id": "5",
+    "title": "Managed IT Operations",
+    "description": "24/7 operations, monitoring, service desk, endpoint management, and vendor governance.",
+    "tags": [
+      "ITSM",
+      "Monitoring",
+      "Support"
+    ],
+    "status": "published",
+    "createdAt": "2026-05-02T18:51:50.056Z"
+  },
+  {
+    "id": "6",
+    "title": "Digital Workplace",
+    "description": "Secure collaboration environments, device strategy, and productivity platform modernization.",
+    "tags": [
+      "Microsoft 365",
+      "Identity",
+      "Endpoint"
+    ],
+    "status": "published",
+    "createdAt": "2026-05-02T18:51:50.056Z"
+  },
+  {
+    "id": "7",
+    "title": "Enterprise Architecture Advisory",
+    "description": "Roadmaps, governance, and portfolio modernization for complex enterprise technology estates.",
+    "tags": [
+      "Roadmaps",
+      "Governance",
+      "Modernization"
+    ],
+    "status": "published",
+    "createdAt": "2026-05-02T18:51:50.056Z"
+  }
+]

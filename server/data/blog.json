@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "title": "How CIOs Can De-risk Cloud Modernization",
+    "slug": "de-risk-cloud-modernization",
+    "excerpt": "A practical operating model for cloud programs that need speed without losing control.",
+    "body": "Successful modernization programs balance platform standards, security controls, and measurable product outcomes.",
+    "status": "published",
+    "createdAt": "2026-05-02T18:51:50.059Z"
+  },
+  {
+    "id": "2",
+    "title": "What Mature Managed IT Looks Like in 2026",
+    "slug": "mature-managed-it-2026",
+    "excerpt": "The best managed operations teams are becoming observability, automation, and governance partners.",
+    "body": "Enterprise operations should connect service quality to business risk, employee experience, and platform reliability.",
+    "status": "draft",
+    "createdAt": "2026-05-02T18:51:50.059Z"
+  }
+]
